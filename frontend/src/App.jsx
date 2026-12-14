@@ -5,6 +5,9 @@ import AssetDetail from './pages/AssetDetail'
 import AssetList from './pages/AssetList'
 import AssetNew from './pages/AssetNew'
 import Employees from './pages/Employees'
+import SubscriptionDetail from './pages/SubscriptionDetail'
+import SubscriptionList from './pages/SubscriptionList'
+import SubscriptionNew from './pages/SubscriptionNew'
 
 function Placeholder({ title }) {
   return (
@@ -25,15 +28,9 @@ function App() {
           <Route path="/assets" element={<AssetList />} />
           <Route path="/assets/new" element={<AssetNew />} />
           <Route path="/assets/:id" element={<AssetDetail />} />
-          <Route path="/subscriptions" element={<Placeholder title="Subscriptions" />} />
-          <Route
-            path="/subscriptions/new"
-            element={<Placeholder title="New subscription" />}
-          />
-          <Route
-            path="/subscriptions/:id"
-            element={<Placeholder title="Subscription details" />}
-          />
+          <Route path="/subscriptions" element={<SubscriptionList />} />
+          <Route path="/subscriptions/new" element={<SubscriptionNew />} />
+          <Route path="/subscriptions/:id" element={<SubscriptionDetail />} />
           <Route path="*" element={<Placeholder title="Page not found" />} />
         </Route>
       </Routes>

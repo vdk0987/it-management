@@ -11,6 +11,8 @@ export default function FormField({
   disabled = false,
   required = false,
   maxLength,
+  min,
+  step,
 }) {
   const classes = options
     ? `form-select${error ? ' is-invalid' : ''}`
@@ -50,6 +52,8 @@ export default function FormField({
           required={required}
           disabled={disabled}
           maxLength={maxLength}
+          min={min}
+          step={step}
           aria-invalid={Boolean(error)}
         />
       )}
