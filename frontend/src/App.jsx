@@ -1,5 +1,7 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
+import Loading from './components/Loading'
 import Layout from './components/Layout'
 import AssetDetail from './pages/AssetDetail'
 import AssetList from './pages/AssetList'
@@ -8,6 +10,8 @@ import Employees from './pages/Employees'
 import SubscriptionDetail from './pages/SubscriptionDetail'
 import SubscriptionList from './pages/SubscriptionList'
 import SubscriptionNew from './pages/SubscriptionNew'
+
+const Dashboard = lazy(() => import('./pages/Dashboard'))
 
 function Placeholder({ title }) {
   return (
@@ -23,7 +27,14 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route path="/" element={<Placeholder title="Dashboard" />} />
+          <Route
+            path="/"
+            element={
+              <Suspense fallback={<Loading message="Loading dashboard…" />}>
+                <Dashboard />
+              </Suspense>
+            }
+          />
           <Route path="/employees" element={<Employees />} />
           <Route path="/assets" element={<AssetList />} />
           <Route path="/assets/new" element={<AssetNew />} />
