@@ -1,6 +1,9 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 import Layout from './components/Layout'
+import AssetDetail from './pages/AssetDetail'
+import AssetList from './pages/AssetList'
+import AssetNew from './pages/AssetNew'
 import Employees from './pages/Employees'
 
 function Placeholder({ title }) {
@@ -19,9 +22,9 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Placeholder title="Dashboard" />} />
           <Route path="/employees" element={<Employees />} />
-          <Route path="/assets" element={<Placeholder title="Assets" />} />
-          <Route path="/assets/new" element={<Placeholder title="New asset" />} />
-          <Route path="/assets/:id" element={<Placeholder title="Asset details" />} />
+          <Route path="/assets" element={<AssetList />} />
+          <Route path="/assets/new" element={<AssetNew />} />
+          <Route path="/assets/:id" element={<AssetDetail />} />
           <Route path="/subscriptions" element={<Placeholder title="Subscriptions" />} />
           <Route
             path="/subscriptions/new"

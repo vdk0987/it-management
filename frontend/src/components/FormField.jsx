@@ -6,7 +6,9 @@ export default function FormField({
   onChange,
   type = 'text',
   options,
+  emptyOption,
   error,
+  disabled = false,
   required = false,
   maxLength,
 }) {
@@ -27,8 +29,10 @@ export default function FormField({
           value={value}
           onChange={onChange}
           required={required}
+          disabled={disabled}
           aria-invalid={Boolean(error)}
         >
+          {emptyOption && <option value="">{emptyOption}</option>}
           {options.map((option) => (
             <option key={option.value} value={option.value}>
               {option.label}
@@ -44,6 +48,7 @@ export default function FormField({
           value={value}
           onChange={onChange}
           required={required}
+          disabled={disabled}
           maxLength={maxLength}
           aria-invalid={Boolean(error)}
         />
