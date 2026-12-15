@@ -24,13 +24,13 @@ const summaryFields = [
 
 export default function DashboardSummary({ summary }) {
   return (
-    <div className="row g-3 mb-4">
+    <div className="dashboard-summary row g-3 mb-4">
       {summaryFields.map(([label, key]) => (
         <div className="col-12 col-sm-6 col-xl-3" key={key}>
-          <section className="card h-100">
+          <section className="summary-card card h-100">
             <div className="card-body">
-              <p className="text-secondary mb-2">{label}</p>
-              <p className="h4 mb-0">
+              <p className="summary-label">{label}</p>
+              <p className="summary-value">
                 {moneyFields.has(key)
                   ? inr(Number(summary[key]))
                   : Number(summary[key]).toLocaleString('en-IN')}

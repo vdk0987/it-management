@@ -6,7 +6,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-payassured}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-payassured}
     ports:
-      - "5432:5432"
+      - "5462:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./db/init-test.sql:/docker-entrypoint-initdb.d/10-init-test.sql:ro

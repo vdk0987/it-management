@@ -49,7 +49,13 @@ export default function Dashboard() {
 
   return (
     <>
-      <h1 className="h2 mb-4">Dashboard</h1>
+      <div className="page-heading mb-4">
+        <span className="dashboard-chart-kicker">Your workspace at a glance</span>
+        <h1 className="h2 mb-2">Dashboard</h1>
+        <p className="text-secondary mb-0">
+          A clear view of your assets, subscriptions, and upcoming renewals.
+        </p>
+      </div>
       <ErrorAlert error={error} />
       {loading ? (
         <Loading message="Loading dashboard…" />

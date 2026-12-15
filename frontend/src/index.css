@@ -1,18 +1,153 @@
 :root {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #202734;
+  background: #e9edf1;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
 }
 
 body {
-  margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #f8f9fa;
+  margin: 0;
+  color: #202734;
+  background: #e9edf1;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: #328fda;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1777c4;
 }
 
 #root {
   min-height: 100vh;
+}
+
+.app-content h1.h2 {
+  color: #202734;
+  font-size: clamp(24px, 2.2vw, 31px);
+  font-weight: 730;
+  letter-spacing: -0.045em;
+}
+
+.app-content h2,
+.app-content h3 {
+  color: #28313d;
+  font-weight: 680;
+  letter-spacing: -0.025em;
+}
+
+.app-content .text-secondary {
+  color: #929ba5 !important;
+}
+
+.app-content .card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #f0f1f3;
+  border-radius: 18px;
+  box-shadow: 0 8px 26px rgb(34 47 62 / 3%);
+}
+
+.app-content .card-body {
+  padding: 22px;
+}
+
+.app-content .btn {
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.app-content .btn-primary {
+  background: #6fae9a;
+  border-color: #6fae9a;
+}
+
+.app-content .btn-primary:hover,
+.app-content .btn-primary:focus {
+  background: #5a9a85;
+  border-color: #5a9a85;
+}
+
+.app-content .btn-outline-primary {
+  color: #438dce;
+  border-color: #c5dced;
+}
+
+.app-content .btn-outline-primary:hover {
+  color: #fff;
+  background: #438dce;
+  border-color: #438dce;
+}
+
+.app-content .form-control,
+.app-content .form-select {
+  min-height: 42px;
+  color: #34404e;
+  border-color: #e5e8ec;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.app-content textarea.form-control {
+  min-height: 96px;
+}
+
+.app-content .form-control:focus,
+.app-content .form-select:focus {
+  border-color: #8ebba9;
+  box-shadow: 0 0 0 3px rgb(111 174 154 / 14%);
+}
+
+.app-content .table {
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: #f8fafb;
+  --bs-table-hover-bg: #f4f8f7;
+  color: #394451;
+  font-size: 12px;
+}
+
+.app-content .table thead th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  color: #8c96a1;
+  border-bottom-color: #edf0f2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.app-content .table td {
+  padding-top: 13px;
+  padding-bottom: 13px;
+  border-color: #f0f1f3;
+}
+
+.app-content .alert {
+  border: 0;
+  border-radius: 13px;
+  font-size: 13px;
+}
+
+.app-content .badge {
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 650;
 }

@@ -1,0 +1,83 @@
+.dashboard-summary .summary-card {
+  position: relative;
+  min-height: 126px;
+}
+
+.dashboard-summary .summary-card::after {
+  position: absolute;
+  top: 21px;
+  right: 20px;
+  width: 9px;
+  height: 9px;
+  background: var(--summary-accent, #4a9ee4);
+  border-radius: 50%;
+  content: "";
+}
+
+.dashboard-summary > div:nth-child(4n + 2) .summary-card {
+  --summary-accent: #38b99a;
+}
+
+.dashboard-summary > div:nth-child(4n + 3) .summary-card {
+  --summary-accent: #8276cf;
+}
+
+.dashboard-summary > div:nth-child(4n + 4) .summary-card {
+  --summary-accent: #e1b45c;
+}
+
+.dashboard-summary .summary-label {
+  max-width: 85%;
+  margin-bottom: 17px;
+  color: #939ca6;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dashboard-summary .summary-value {
+  margin-bottom: 0;
+  color: #202734;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 730;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-chart-card {
+  min-height: 385px;
+}
+
+.dashboard-chart-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.dashboard-chart-heading h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.dashboard-chart-kicker {
+  display: block;
+  margin-bottom: 5px;
+  color: #9aa3ad;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.dashboard-chart-value {
+  color: #28313d;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dashboard-table-card h2 {
+  margin-bottom: 14px;
+  font-size: 16px;
+}

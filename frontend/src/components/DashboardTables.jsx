@@ -3,7 +3,7 @@ import EmptyState from './EmptyState'
 
 function TableSection({ title, emptyMessage, headers, children, empty }) {
   return (
-    <section className="card mb-4">
+    <section className="dashboard-table-card card mb-4">
       <div className="card-body">
         <h2 className="h5">{title}</h2>
         {empty ? (
