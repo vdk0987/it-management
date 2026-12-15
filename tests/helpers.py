@@ -11,7 +11,7 @@ def add_employee(db, status="Active"):
     employee = Employee(
         employee_id=f"E-{suffix[:20]}",
         employee_name="Test Employee",
-        email=f"{suffix}@example.test",
+        email=f"{suffix}@example.com",
         department="IT",
         employment_status=status,
     )

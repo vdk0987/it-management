@@ -27,8 +27,11 @@ def list_employees(
     status_filter: Annotated[EmployeeStatus | None, Query(alias="status")] = None,
 ) -> dict[str, Any]:
     statement = select(Employee).order_by(Employee.id)
-    if department is not None:
-        statement = statement.where(Employee.department == department.strip())
+    department_query = department.strip() if department else ""
+    if department_query:
+        statement = statement.where(
+            Employee.department.ilike(f"%{department_query}%")
+        )
     if status_filter is not None:
         statement = statement.where(Employee.employment_status == status_filter)
     employees = db.scalars(statement).all()
